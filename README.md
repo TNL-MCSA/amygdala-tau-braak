@@ -10,6 +10,8 @@ Cohorts: TRIAD ([¹⁸F]MK-6240) and ADNI ([¹⁸F]flortaucipir).
 
 **No participant data are included.** TRIAD and ADNI data are available upon reasonable request and approval by the respective cohort administrators (TRIAD: triad.tnl-mcgill.com; ADNI: adni.loni.usc.edu).
 
+`masks/` contains the regions of interest used in the study: the tau-PET Braak stage ROIs and the three amygdala subregions (see `masks/README.md`).
+
 `data_synthetic/` contains a small **synthetic** dataset (randomly generated values, no real participants) with the same columns as the analysis tables, restricted to the variables used in the study. It lets the whole pipeline run end to end; its results are meaningless.
 
 ## Requirements
@@ -39,7 +41,7 @@ Outputs: `output/` holds aggregate tables, figures (TIFF, 600 dpi) and logs. `de
 | Figure 5 (regional associations, shared vs unique variance) | `05_associations.R`, `22_incremental_fit.R`, `25_figure_assembly.R` |
 | Positivity thresholds (Gaussian mixtures) | `02_gmm_thresholds.R` |
 | Region collinearity (r, VIF) | `28_roi_correlations.R` |
-| Fig. S1 (subregion masks) | `tools/figure_amygdala_masks.py` |
+| Fig. S1 (subregion masks) | `tools/figure_amygdala_masks.py` with `masks/amygdala_subregions/` (needs the ADNI space template, not included) |
 | Fig. S2 (smoothed [¹⁸F]MK-6240) and sensitivity sets | `07_supplementary.R` |
 | Fig. S3 (clinical measures by stage) | `15_staging_clinical_contrast.R` |
 | Fig. S4 (subregions and clinical measures) | `05_associations.R` |
