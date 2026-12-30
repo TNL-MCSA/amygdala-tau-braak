@@ -2,7 +2,7 @@
 
 Analysis code for:
 
-> Aumont E, et al., for the Alzheimer's Disease Neuroimaging Initiative. *Amygdalar tau-PET signal emerges early and opens PET-based Braak stage III: timing, staging and clinical correlates with [¹⁸F]MK-6240 and [¹⁸F]flortaucipir.* (preprint / journal reference to be added)
+> Aumont E, et al., for the Alzheimer's Disease Neuroimaging Initiative. *Amygdala tau-PET signal emerges early and opens PET-based Braak stage III: timing, staging and clinical correlates with [¹⁸F]MK-6240 and [¹⁸F]flortaucipir.* (preprint / journal reference to be added)
 
 Cohorts: TRIAD ([¹⁸F]MK-6240) and ADNI ([¹⁸F]flortaucipir).
 
